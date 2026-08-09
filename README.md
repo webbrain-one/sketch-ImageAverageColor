@@ -1,3 +1,5 @@
+
+
 # Sketch Image Average Color
 
 A [Sketch](http://bohemiancoding.com/sketch/) plugin to save and use the average color of an image. 
@@ -33,6 +35,7 @@ Use [Sketch Toolbox](http://sketchtoolbox.com/) to search for `Image average col
 * `ctrl shift g` to save the image average color as global color
 * `ctrl shift d` to save the image average color as document color
 * `ctrl shift f` to fill a layer from the image average color
+* `ctrl shift t` to copy the image average color to clipboard
 
 ## License
 Sketch Image Average Color is released under the MIT license.
@@ -40,4 +43,3 @@ Sketch Image Average Color is released under the MIT license.
 ## Author
 
 Made by Antonio J. Martinez. [@AntonioJMS](https://twitter.com/AntonioJMS)
-
